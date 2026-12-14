@@ -1,0 +1,55 @@
+{
+  "flows": [
+    {
+      "channel": "Meta",
+      "headline": "Make this year’s family Christmas collage together 🎄",
+      "paywall_opens_on": "Yearly, after they save “the Merriest Christmas” collage, watermark on",
+      "note": "asks “Who’s in this year’s Christmas collage?”; the paywall hero is their collage: “Remove Watermark · Unlock all Christmas templates”, 4.8 ★ and Save 40% above the plans"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Make your long-distance bestie something special 💛",
+      "paywall_opens_on": "Yearly, after they send her the collage (“I made this collage for you!!”)",
+      "note": "asks “How will you give it to her?”; trial timeline Today, Day 6, Day 7 under “Give her the gift without the watermark”"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Scroll back through this year and put all the moments you forgot in one collage 📸",
+      "paywall_opens_on": "Yearly, after they save their July–December 2026 recap",
+      "note": "asks “What was your 2026 about?”; proof first (4.8 from 1.9M ratings), Yearly and Monthly side by side"
+    }
+  ],
+  "prices": {
+    "yearly": "$35.99",
+    "monthly": "$4.99",
+    "trial": "7 days",
+    "one_time": "$1.99 Remove Watermark and Ads",
+    "source": "recorded onboarding paywall (ScreensDesign) and US App Store listing, In-App Purchases, December 2026"
+  },
+  "today": {
+    "text": "every install, whatever the ad, meets “Pick 3 or more topics” under the iOS notification prompt, then the home screen and “Remove Watermark · Unlock All Content” at $35.99 a year with 7 days free; all three Meta ads link to the holiday-cards web page whose OneLink (pid=PicCollage_Web, piccollage://) carries no campaign",
+    "source": "screensdesign_replay + landing page links"
+  },
+  "asks": [
+    "Who’s in this year’s Christmas collage?",
+    "How will you give it to her?",
+    "What was your 2026 about?"
+  ],
+  "paywall": {
+    "headline": "Remove Watermark · Unlock all Christmas templates",
+    "uses_answers": true
+  },
+  "rebuild": "each Meta promise (family Christmas, long-distance bestie gift, Year Recap) opens its own first launch: the ad’s own words and templates, one question, a first collage saved or sent before the price, a paywall that names the occasion, notifications asked after it, and the $1.99 Remove Watermark and Ads on close",
+  "languages": ["en", "zh-TW"],
+  "ideas": [
+    {"n": 1, "title": "Open on the occasion the ad sold", "screen": "Arrive", "outcome": "CR +10–20%"},
+    {"n": 2, "title": "Let them make one collage before the paywall", "screen": "First collage", "outcome": "CR +10–20%"},
+    {"n": 3, "title": "Put 1.9M ratings and the 40% saving where they choose", "screen": "Paywall", "outcome": "CR +10–15% · ARPU +10–15%"},
+    {"n": 4, "title": "Ask for notifications after the paywall, with a reason", "screen": "Notifications", "outcome": "CR +5–10%"},
+    {"n": 5, "title": "One honest offer for people who close it", "screen": "Offer on close", "outcome": "ARPU +5–10%"}
+  ],
+  "outcome": {"purchases": "+10–20%", "arpu": "+10–15%"},
+  "local": "http://localhost:8744/",
+  "liveUrl": "https://eddieatadapty.github.io/piccollage-flow-rebuild-v2/",
+  "published": false
+}
